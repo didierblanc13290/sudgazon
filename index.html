@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr" data-platform="shopify-mock">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sud Gazon – Gazon synthétique haut de gamme</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gazon synthétique premium pour jardins, piscines, terrasses et terrains de sport. Pose et fourniture en région Sud." />
+  <!-- Shopify style meta footprints (préparation intégration thème) -->
+  <meta name="generator" content="Shopify-like" />
+  <meta name="shopify-digital-wallet" content="enabled" />
+  <meta id="shopify-checkout-api-token" content="sudgazon-static-mock" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- /Shopify footprints -->
+</head>
+<body data-shopify-theme="sudgazon-onepage">
+  <!-- Panier / Simule le mini-cart Shopify -->
+  <div id="cart-drawer" class="cart-drawer" data-shopify-section="mini-cart">
+    <div class="cart-drawer__header">
+      <h2>Votre sélection</h2>
+      <button class="cart-drawer__close" aria-label="Fermer">&times;</button>
+    </div>
+    <div class="cart-drawer__items" data-cart-items></div>
+    <div class="cart-drawer__footer">
+      <div class="cart-drawer__total">
+        <span>Total estimatif :</span>
+        <span data-cart-total>0,00 €</span>
+      </div>
+      <button class="btn btn-primary btn-full" type="button" onclick="window.open('https://www.sudgazon.com/contact','_blank')">
+        Demander un devis
+      </button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" data-shopify-section="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark"></span>
+        Sud Gazon
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Accueil</a>
+        <a href="#about">Expertise</a>
+        <a href="#products">Gazons</a>
+        <a href="#applications">Applications</a>
+        <a href="#engagements">Engagements</a>
+      </nav>
+      <div class="header-actions">
+        <a class="link-website" href="https://www.sudgazon.com/" target="_blank" rel="noopener">
+          Voir le site officiel
+        </a>
+        <button class="cart-button" data-cart-trigger data-shopify-drawer="cart">
+          <i class="fas fa-layer-group"></i>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero fade" data-shopify-section="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Gazon synthétique haut de gamme pour des extérieurs toujours verts</h1>
+        <p>
+          Jardins, piscines, terrasses, rooftops ou terrains de sport : Sud Gazon vous accompagne de l’étude à la pose
+          avec des solutions durables, esthétiques et sans entretien.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Découvrir les gazons</a>
+          <a href="https://www.sudgazon.com/" target="_blank" rel="noopener" class="btn btn-secondary">
+            Visiter sudgazon.com
+          </a>
+        </div>
+        <ul class="hero-benefits">
+          <li><i class="fas fa-award"></i> Plus de 10 ans d’expérience</li>
+          <li><i class="fas fa-water"></i> Économies d’eau et zéro tonte</li>
+          <li><i class="fas fa-leaf"></i> Fibres recyclées et non toxiques</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&h=700&fit=crop" alt="Jardin avec gazon synthétique autour d'une piscine" />
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about" class="section about fade" data-shopify-section="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2>Spécialiste du gazon synthétique en région Sud</h2>
+        <p>
+          Sud Gazon conçoit et réalise des aménagements sur mesure : jardins familiaux, tours de piscine, putting green,
+          aires de jeux ou terrains de sport clé en main.
+        </p>
+        <p>
+          Nos gazons nouvelle génération à mémoire de forme offrent un toucher doux, un rendu ultra naturel et une excellente
+          résistance au piétinement, tout en réduisant l’arrosage et l’entretien à presque zéro.
+        </p>
+        <div class="about-stats">
+          <div><span>10+ ans</span><small>d’expertise terrain</small></div>
+          <div><span>6 modèles</span><small>de gazons premium</small></div>
+          <div><span>1000+</span><small>réalisations posées</small></div>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1487300001871-12053913095d?w=900&h=700&fit=crop" alt="Pose de gazon synthétique autour d'une terrasse" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section id="products" class="section products" data-shopify-section="featured-collection" data-collection-handle="gazons-synthetiques">
+    <div class="container">
+      <div class="products-header fade">
+        <h2>Gamme de gazons synthétiques</h2>
+        <p>Choisissez le modèle adapté à votre usage : jardin, piscine, balcon, golf ou terrain de sport.</p>
+      </div>
+
+      <!-- Simule un grid de produits Shopify -->
+      <div class="products-grid" data-shopify-products-grid>
+
+        <!-- Produit 1 -->
+        <article class="product-card fade" data-product-id="1" data-shopify-product-handle="riviera-35">
+          <div class="product-card__image">
+            <div class="product-icon icon-soft">
+              <i class="fas fa-grip-lines-vertical"></i>
+            </div>
+            <span class="product-card__badge">Best-seller</span>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★★</span>
+              <span>4,8/5 (214 avis)</span>
+            </div>
+            <h3 class="product-card__title">Riviera 35 mm – Jardin & Piscine</h3>
+            <p class="product-card__description">
+              Gazon polyvalent pour jardins et contours de piscine, mélange de fibres droites et frisées pour un rendu
+              naturel toute l’année.
+            </p>
+            <div class="product-card__price" data-price="3299">À partir de 32,99 € / m²</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/nos-produits-nos-gazons-synthetiques-w1" target="_blank" class="btn btn-ghost">Détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 2 -->
+        <article class="product-card fade" data-product-id="2" data-shopify-product-handle="prestige-45">
+          <div class="product-card__image">
+            <div class="product-icon icon-luxe">
+              <i class="fas fa-crown"></i>
+            </div>
+            <span class="product-card__badge">Luxe</span>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★★</span>
+              <span>4,9/5 (96 avis)</span>
+            </div>
+            <h3 class="product-card__title">Prestige 45 mm – Effet pelouse naturelle</h3>
+            <p class="product-card__description">
+              Fibres très denses, hauteur généreuse et nuances de verts pour les projets haut de gamme : villas,
+              hôtels, résidences de prestige.
+            </p>
+            <div class="product-card__price" data-price="4199">À partir de 41,99 € / m²</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/jardin-et-piscine-w1" target="_blank" class="btn btn-ghost">Inspirations</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 3 -->
+        <article class="product-card fade" data-product-id="3" data-shopify-product-handle="urban-30">
+          <div class="product-card__image">
+            <div class="product-icon icon-balcony">
+              <i class="fas fa-city"></i>
+            </div>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★☆</span>
+              <span>4,6/5 (72 avis)</span>
+            </div>
+            <h3 class="product-card__title">Urban 30 mm – Balcon & Terrasse</h3>
+            <p class="product-card__description">
+              Gazon léger spécialement pensé pour les petites surfaces : balcons, toits-terrasses, patios, showrooms.
+            </p>
+            <div class="product-card__price" data-price="2799">À partir de 27,99 € / m²</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/" target="_blank" class="btn btn-ghost">Voir un projet</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 4 -->
+        <article class="product-card fade" data-product-id="4" data-shopify-product-handle="green-pro-16">
+          <div class="product-card__image">
+            <div class="product-icon icon-golf">
+              <i class="fas fa-golf-ball-tee"></i>
+            </div>
+            <span class="product-card__badge">Putting green</span>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★★</span>
+              <span>4,9/5 (53 avis)</span>
+            </div>
+            <h3 class="product-card__title">Green Pro 16 mm – Golf & Putting</h3>
+            <p class="product-card__description">
+              Roulement de balle proche d’un parcours pro. Idéal pour putting green privé, zones d’entraînement ou
+              practice.
+            </p>
+            <div class="product-card__price" data-price="4999">À partir de 49,99 € / m²</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/golfs-et-putting-green-w1" target="_blank" class="btn btn-ghost">Voir les greens</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 5 -->
+        <article class="product-card fade" data-product-id="5" data-shopify-product-handle="arena-40">
+          <div class="product-card__image">
+            <div class="product-icon icon-sport">
+              <i class="fas fa-futbol"></i>
+            </div>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★★</span>
+              <span>4,7/5 (88 avis)</span>
+            </div>
+            <h3 class="product-card__title">Arena 40 mm – Terrains de sport</h3>
+            <p class="product-card__description">
+              Gazon renforcé pour foot à 5, multisport, écoles et complexes indoor/outdoor, avec excellente tenue dans
+              le temps.
+            </p>
+            <div class="product-card__price" data-price="3799">À partir de 37,99 € / m²</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/terrains-de-sport-en-synthetique-w1" target="_blank" class="btn btn-ghost">Voir les terrains</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 6 -->
+        <article class="product-card fade" data-product-id="6" data-shopify-product-handle="kit-pose">
+          <div class="product-card__image">
+            <div class="product-icon icon-accessories">
+              <i class="fas fa-toolbox"></i>
+            </div>
+            <span class="product-card__badge">Accessoires</span>
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__rating">
+              <span class="product-card__rating-stars">★★★★☆</span>
+              <span>4,5/5 (61 avis)</span>
+            </div>
+            <h3 class="product-card__title">Kit de pose complet</h3>
+            <p class="product-card__description">
+              Bande de jonction, colle, clous, géotextile… tout le nécessaire pour poser votre gazon synthétique dans
+              les règles de l’art.
+            </p>
+            <div class="product-card__price" data-price="15900">À partir de 159,00 € / kit</div>
+            <div class="product-card__actions">
+              <button class="btn btn-primary btn-add-to-cart" data-shopify-add-to-cart>Ajouter à la sélection</button>
+              <a href="https://www.sudgazon.com/nos-produits-nos-accessoires-de-pose-w1" target="_blank" class="btn btn-ghost">Voir les accessoires</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Applications -->
+  <section id="applications" class="section applications fade" data-shopify-section="applications">
+    <div class="container">
+      <h2>Applications possibles</h2>
+      <p class="section-intro">
+        Du petit balcon au terrain de sport, le gazon synthétique trouve sa place partout. Sud Gazon vous guide vers la
+        bonne solution.
+      </p>
+      <div class="applications-grid">
+        <div class="app-card">
+          <i class="fas fa-house-chimney"></i>
+          <h3>Jardin & piscine</h3>
+          <p>Une pelouse agréable pieds nus, sans boue ni flaques, idéale autour d’une piscine ou d’un coin détente.</p>
+        </div>
+        <div class="app-card">
+          <i class="fas fa-building"></i>
+          <h3>Balcon & terrasse</h3>
+          <p>Transformez un balcon urbain en mini oasis verte, avec un gazon léger et facile à poser.</p>
+        </div>
+        <div class="app-card">
+          <i class="fas fa-children"></i>
+          <h3>Aires de jeux & écoles</h3>
+          <p>Surface amortissante, résistante au piétinement, parfaite pour les enfants et structures collectives.</p>
+        </div>
+        <div class="app-card">
+          <i class="fas fa-golf-ball-tee"></i>
+          <h3>Golf & putting green</h3>
+          <p>Zones d’entraînement personnalisées avec roulement de balle performant et entretien minimal.</p>
+        </div>
+        <div class="app-card">
+          <i class="fas fa-futbol"></i>
+          <h3>Terrains de sport</h3>
+          <p>Foot à 5, padel, multisport : solutions complètes avec gazon, clôtures et équipements.</p>
+        </div>
+        <div class="app-card">
+          <i class="fas fa-store"></i>
+          <h3>Événementiel & showroom</h3>
+          <p>Scénographies, stands, terrasses d’hôtels ou restaurants : créez une ambiance végétale instantanée.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engagements -->
+  <section id="engagements" class="section trust fade" data-shopify-section="values">
+    <div class="container">
+      <h2>Les engagements Sud Gazon</h2>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <i class="fas fa-recycle"></i>
+          <h3>Fibres recyclées</h3>
+          <p>Gazons certifiés GRS intégrant des matériaux recyclés pour limiter l’impact environnemental.</p>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-seedling"></i>
+          <h3>Respect de l’environnement</h3>
+          <p>Réduction des arrosages, zéro tonte et moins de produits chimiques dans votre jardin.</p>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-shield-heart"></i>
+          <h3>Non toxique</h3>
+          <p>Fibres sans plomb ni métaux lourds, adaptées aux enfants et aux animaux de compagnie.</p>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-sun"></i>
+          <h3>Garantie UV 10 ans</h3>
+          <p>Résistance aux UV et à la décoloration pour un gazon toujours vert, même en plein soleil.</p>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-user-tie"></i>
+          <h3>Particuliers & pros</h3>
+          <p>Accompagnement complet pour les propriétaires privés, collectivités, promoteurs et complexes sportifs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer" data-shopify-section="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Sud Gazon</h3>
+        <p>Expert du gazon synthétique en région Sud : de la vente à la pose clé en main.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact & devis</h4>
+        <p>Pour tout projet de gazon synthétique, rendez-vous sur le site officiel :</p>
+        <p>
+          <a href="https://www.sudgazon.com/" target="_blank" rel="noopener">www.sudgazon.com</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Zones d’intervention</h4>
+        <p>Côte d’Azur, Alpes-Maritimes, Var et projets sportifs partout en France.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sud Gazon – Page de présentation non officielle.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
